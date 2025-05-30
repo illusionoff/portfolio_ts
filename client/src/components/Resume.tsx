@@ -14,11 +14,11 @@ export const Resume: FC = () => {
           </a>
         </p>
         <p>
-          <a target='_blank' rel='noreferrer' href='/Resume_Siniakou_Alex.docx'>
+          <a target='_blank' rel='noreferrer' href='/Resume_Siniakou_Alex.doc'>
             <i className='fa fa-file-text fa-fw fa-2x grey-text text-darken-2'></i>
           </a>
-          <a target='_blank' rel='noreferrer' href='/Resume_Siniakou_Alex.docx'>
-            Resume_Siniakou_Alex.docx
+          <a target='_blank' rel='noreferrer' href='/Resume_Siniakou_Alex.doc'>
+            Resume_Siniakou_Alex.doc
           </a>
         </p>
       </div>

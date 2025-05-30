@@ -29,7 +29,7 @@ export const PortfolioData: IProject = {
   },
   mainTechnologies: [
     'TypeScript',
-    'Nodejs, Nestjs, npm, REST API',
+    'Nodejs, Nestjs',
     'React, materializecss',
     'PostgreSQL, sequelize',
     'Swagget REST API',

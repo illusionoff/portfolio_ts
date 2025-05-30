@@ -20,6 +20,22 @@ export const Contact: FC = () => {
     <div>
       <h3 className='page-title white-text'>Contact</h3>
       <div className='container'>
+        {/* Добавим Telegram в начало */}
+        <p>
+          <a
+            target='_blank'
+            rel='noreferrer'
+            href='https://t.me/AlexSiniakou'
+            data-position='top'
+            data-tooltip='Telegram'
+            className='btn-floating btn-large waves-effect waves-light brown tooltipped'
+          >
+            <i className='fab fa-telegram-plane fa-fw'></i>
+          </a>
+          <a target='_blank' rel='noreferrer' href='https://t.me/AlexSiniakou' className='hoverline'>
+            @AlexSiniakou
+          </a>
+        </p>
         <p>
           <a
             href='mailto:siniakoualiaksandr@gmail.com'
@@ -55,6 +71,21 @@ export const Contact: FC = () => {
           </a>
           <a href='tel:+375292991308' className='hoverline'>
             МТС: +375(29)-299-13-08
+          </a>
+        </p>
+        <p>
+          <a
+            target='_blank'
+            rel='noreferrer'
+            href='https://www.linkedin.com/in/siniakoualex/'
+            data-position='top'
+            data-tooltip='LinkedIn'
+            className='btn-floating btn-large waves-effect waves-light brown tooltipped'
+          >
+            <i className='fab fa-linkedin fa-fw'></i>
+          </a>
+          <a target='_blank' rel='noreferrer' href='https://www.linkedin.com/in/siniakoualex/' className='hoverline'>
+            linkedin.com/in/siniakoualex
           </a>
         </p>
         <p className='test-link-mini'>

@@ -2,7 +2,7 @@ import { IProject } from '../interfaces/Project';
 
 export const LandProData: IProject = {
   description: {
-    title: 'ООО "ЛэндПро"',
+    title: 'ООО "ЛэндПро" РФ',
     titleDetailed: 'Junior Node.js Nest.js developer',
     titleUrl: 'landpro.site',
     imgSrc: 'images/landpro.png',
@@ -28,6 +28,8 @@ export const LandProData: IProject = {
     'Nodejs, Nestjs, npm, REST API',
     'React, AdminJS',
     'PostgreSQL, TypeORM',
+    'Docker',
+    'Git',
     'eslint, prettier',
   ],
 };
