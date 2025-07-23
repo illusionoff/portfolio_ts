@@ -5,10 +5,10 @@ export const AbTradeData: IProject = {
     title: 'ООО "АБСОЛЮТ-ТРЕЙД" Москва',
     titleDetailed: `Является дочерней компанией ООО "Кабельный Завод "ЭКСПЕРТ-КАБЕЛЬ".
     Ведущий  middle программист бэкенд node.js, nest.js. Удаленная работа.`,
-    titleUrl: 'expert-cable.ru', // expert-cable.ru
+    titleUrl: 'ab-trade.ru', // expert-cable.ru
     imgSrc: 'images/abtrade.png',
     imgAlt: 'abtrade logo',
-    href: 'https://expert-cable.ru/',
+    href: 'https://ab-trade.ru',
     role: 'Back-end',
     interval: 'Март 2023 — Июнь 2025 (2 года 3 месяца).',
     text: '',
